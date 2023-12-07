@@ -4,31 +4,55 @@ const path = require("node:path");
 let splash;
 
 app.on("ready", () => {
+	const { width, height } =
+		require("electron").screen.getPrimaryDisplay().workAreaSize;
+	
+
 	mainWindow = new BrowserWindow({
-		width: 1920,
-		height: 1080,
+		width: width / 2,
+		height: height,
+		show: false,
+		x: width/2,
+		y: 0,
+		autoHideMenuBar: true,
+		webPreferences: {
+			nodeIntegration: true,
+			preload: path.join(__dirname, "preload.js"),
+		},
+	});
+	teamsWindow = new BrowserWindow({
+		width: width / 2,
+		height: height,
+		x: 0,
+		y: 0,
 		show: false,
 		autoHideMenuBar: true,
-        webPreferences: {
-            preload: path.join(__dirname, 'preload.js')
-        }
+		webPreferences: {
+			nodeIntegration: true,
+			preload: path.join(__dirname, "preload.js"),
+		},
 	});
 	splash = new BrowserWindow({
 		width: 810,
 		height: 610,
 		frame: false,
-        transparent: true,
+		transparent: true,
 		alwaysOnTop: true,
-        webPreferences: {
-            preload: path.join(__dirname, 'preload.js')
-        }
+		webPreferences: {
+			preload: path.join(__dirname, "preload.js"),
+		},
 	});
 	splash.loadURL(`file://${__dirname}/splash.html`);
-    mainWindow.loadURL(`file://${__dirname}/index.html`);
+	mainWindow.loadURL(`file://${__dirname}/index.html`);
+	teamsWindow.loadURL(`https://teams.microsoft.com/`);
+
+	const pos = mainWindow.getPosition();
 
 	function splashScreen() {
 		splash.destroy();
 		mainWindow.show();
+		teamsWindow.show();
+		mainWindow.focus();
 	}
 
 	setTimeout(splashScreen, 5000);

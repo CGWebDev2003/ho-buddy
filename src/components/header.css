@@ -1,7 +1,9 @@
+@import url("../main.css");
+
 header {
     width: 100%;
     height: 5rem;
-    background-color: aqua;
+    background-color: var(--secondary);
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -14,8 +16,21 @@ header {
     width: 3rem;
     background-color: transparent;
     border-radius: 5px;
-    border: 2px solid white;
+    border: 2px solid var(--primary);
 }
+
+.settingsButton:hover {
+    cursor: pointer;
+    transition: .4s;
+    background-color: var(--primary);
+}
+
+.settingsButton:hover svg {
+    transition: .4s;
+    fill: white;
+}
+
+.settingsButton:focus { background-color: var(--primary-dark);}
 
 .settingsButton i {
     color: black;
