@@ -2,7 +2,6 @@
 
 const { app, BrowserWindow } = require("electron");
 const path = require("node:path");
-const { exec } = require("child_process");
 
 let splash;
 
@@ -45,16 +44,6 @@ app.on("ready", () => {
 		splash.destroy();
 		mainWindow.show();
 		mainWindow.focus();
-		// mainWindow.webContents.openDevTools();
-
-		// exec('powershell.exe -ExecutionPolicy Bypass -File "C:\\xampp\\htdocs\\ho-buddy\\src\\scripts\\startTeams.ps1"', (error, stdout, stderr) => {
-		// 	if (error) {
-		// 		console.error(`Fehler beim Ausführen des Skripts: ${error}`);
-		// 		console.error(`Fehlerausgabe: ${stderr}`);
-		// 		return;
-		// 	}
-		// 	console.log(`Skriptausgabe: ${stdout}`);
-		// });
 	}
 
 	setTimeout(splashScreen, 5100);
