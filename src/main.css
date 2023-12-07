@@ -1,14 +1,34 @@
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css");
 
 :root {
-    --primary: #EDA81F;
-    --primary-dark: #d7991d;
-    --secondary: #68172A;
-
+	--primary: #eda81f;
+	--primary-dark: #d7991d;
+	--secondary: #68172a;
 }
 
 body {
 	margin: 0;
 	padding: 0;
-    background-color: #fdfaf3;
+	background-color: #fdfaf3;
+}
+
+.content {
+	position: absolute;
+	top: 6rem;
+	left: 2rem;
+	width: calc(100% - 4rem);
+	height: calc(100% - 7rem);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.startButton {
+	padding: 16px 64px;
+	border: none;
+	border-radius: 8px;
+	background-color: rgb(43, 177, 43);
+	font-size: 1.2rem;
+	color: white;
+	font-weight: 600;
 }

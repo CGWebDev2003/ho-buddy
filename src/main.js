@@ -1,3 +1,5 @@
+'use strict';
+
 const { app, BrowserWindow } = require("electron");
 const path = require("node:path");
 
@@ -15,8 +17,10 @@ app.on("ready", () => {
 		x: width/2,
 		y: 0,
 		autoHideMenuBar: true,
+		// icon: __dirname + '/assets/icon.png',
 		webPreferences: {
 			nodeIntegration: true,
+			contextIsolation: false,
 			preload: path.join(__dirname, "preload.js"),
 		},
 	});
