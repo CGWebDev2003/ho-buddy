@@ -7,8 +7,5 @@ while ($true)
   $y = ($pos.Y % 500) + 100
   [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point($x, $y)
 
-#    $processId = (Get-Process -Name Electron).Id
-#    echo $processId
-
     Start-Sleep -Seconds 4
 }

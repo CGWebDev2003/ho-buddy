@@ -18,7 +18,7 @@ app.on("ready", () => {
 		y: 0,
 		alwaysOnTop: true,
 		autoHideMenuBar: true,
-		// icon: __dirname + '/assets/icon.png',
+		icon: __dirname + "/src/assets/Icon.png",
 		webPreferences: {
 			nodeIntegration: true,
 			contextIsolation: false,
@@ -44,8 +44,6 @@ app.on("ready", () => {
 		splash.destroy();
 		mainWindow.show();
 		mainWindow.focus();
-
-		// mainWindow.webContents.openDevTools();
 	}
 
 	setTimeout(splashScreen, 5100);

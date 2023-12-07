@@ -1,38 +1,49 @@
 @import url("../main.css");
 
 header {
-    width: 100%;
-    height: 5rem;
-    background-color: var(--secondary);
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
+	width: 100%;
+	height: 4rem;
+	background-color: var(--secondary);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.headline {
+	position: relative;
+	left: 2rem;
+	color: var(--primary);
 }
 
 .settingsButton {
-    position: relative;
-    right: 2rem;
-    height: 3rem;
-    width: 3rem;
-    background-color: transparent;
-    border-radius: 5px;
-    border: 2px solid var(--primary);
+	position: relative;
+	right: 2rem;
+	height: 2rem;
+	width: 2rem;
+	background-color: transparent;
+	border-radius: 5px;
+	border: 2px solid var(--primary);
+	display: flex;
+	align-items: center;
+	justify-content: center;
 }
 
 .settingsButton:hover {
-    cursor: pointer;
-    transition: .4s;
-    background-color: var(--primary);
+	cursor: pointer;
+	transition: 0.4s;
+	background-color: var(--primary);
 }
 
 .settingsButton:hover svg {
-    transition: .4s;
-    fill: white;
+	transition: 0.4s;
+	fill: white;
 }
 
-.settingsButton:focus { background-color: var(--primary-dark);}
+.settingsButton:focus {
+	background-color: var(--primary-dark);
+}
 
 .settingsButton i {
-    color: black;
-    font-size: 1.2rem;
+	color: black;
+	font-size: 1.2rem;
 }

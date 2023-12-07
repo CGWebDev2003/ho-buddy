@@ -10,6 +10,7 @@ body {
 	margin: 0;
 	padding: 0;
 	background-color: #fdfaf3;
+	font-family: "Roboto", sans-serif;
 }
 
 .content {
@@ -37,7 +38,7 @@ body {
 
 .startButton:hover {
 	cursor: pointer;
-	transition: .4s;
+	transition: 0.4s;
 	background-color: rgb(37, 158, 37);
 }
 
@@ -53,6 +54,6 @@ body {
 
 .stopButton:hover {
 	cursor: pointer;
-	transition: .4s;
+	transition: 0.4s;
 	background-color: rgb(158, 37, 37);
 }
