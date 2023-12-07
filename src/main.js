@@ -4,16 +4,15 @@ const path = require("node:path");
 let splash;
 
 app.on("ready", () => {
-	// create main browser window
 	mainWindow = new BrowserWindow({
 		width: 1920,
 		height: 1080,
 		show: false,
+		autoHideMenuBar: true,
         webPreferences: {
             preload: path.join(__dirname, 'preload.js')
         }
 	});
-	// create a new `splash`-Window
 	splash = new BrowserWindow({
 		width: 810,
 		height: 610,
@@ -25,7 +24,6 @@ app.on("ready", () => {
         }
 	});
 	splash.loadURL(`file://${__dirname}/splash.html`);
-    // splash.loadFile("./screens/splash.html")
     mainWindow.loadURL(`file://${__dirname}/index.html`);
 
 	function splashScreen() {
@@ -33,7 +31,7 @@ app.on("ready", () => {
 		mainWindow.show();
 	}
 
-	setTimeout(splashScreen, 4000);
+	setTimeout(splashScreen, 5000);
 });
 
 app.on("window-all-closed", () => {
