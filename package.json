@@ -10,5 +10,10 @@
   "license": "MIT",
   "devDependencies": {
     "electron": "^28.0.0"
+  },
+  "dependencies": {
+    "child_process": "^1.0.2",
+    "exec-sh": "^0.4.0",
+    "node-powershell": "^5.0.1"
   }
 }

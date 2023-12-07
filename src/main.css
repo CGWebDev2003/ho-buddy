@@ -32,3 +32,9 @@ body {
 	color: white;
 	font-weight: 600;
 }
+
+.startButton:hover {
+	cursor: pointer;
+	transition: .4s;
+	background-color: rgb(37, 158, 37);
+}

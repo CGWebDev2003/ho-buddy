@@ -10,7 +10,7 @@ app.on("ready", () => {
 		require("electron").screen.getPrimaryDisplay().workAreaSize;
 	
 
-	mainWindow = new BrowserWindow({
+	const mainWindow = new BrowserWindow({
 		width: width / 2,
 		height: height,
 		show: false,
@@ -24,7 +24,7 @@ app.on("ready", () => {
 			preload: path.join(__dirname, "preload.js"),
 		},
 	});
-	teamsWindow = new BrowserWindow({
+	const teamsWindow = new BrowserWindow({
 		width: width / 2,
 		height: height,
 		x: 0,
@@ -36,7 +36,7 @@ app.on("ready", () => {
 			preload: path.join(__dirname, "preload.js"),
 		},
 	});
-	splash = new BrowserWindow({
+	const splash = new BrowserWindow({
 		width: 810,
 		height: 610,
 		frame: false,
@@ -57,9 +57,10 @@ app.on("ready", () => {
 		mainWindow.show();
 		teamsWindow.show();
 		mainWindow.focus();
+		mainWindow.webContents.openDevTools();
 	}
 
-	setTimeout(splashScreen, 5000);
+	setTimeout(splashScreen, 5100);
 });
 
 app.on("window-all-closed", () => {
