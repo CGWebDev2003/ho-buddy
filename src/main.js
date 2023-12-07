@@ -1,20 +1,20 @@
-'use strict';
+"use strict";
 
 const { app, BrowserWindow } = require("electron");
 const path = require("node:path");
+const { exec } = require("child_process");
 
 let splash;
 
 app.on("ready", () => {
 	const { width, height } =
 		require("electron").screen.getPrimaryDisplay().workAreaSize;
-	
 
 	const mainWindow = new BrowserWindow({
 		width: width / 2,
 		height: height,
 		show: false,
-		x: width/2,
+		x: width / 2,
 		y: 0,
 		alwaysOnTop: true,
 		autoHideMenuBar: true,
@@ -44,11 +44,15 @@ app.on("ready", () => {
 		splash.destroy();
 		mainWindow.show();
 		mainWindow.focus();
+
+		// mainWindow.webContents.openDevTools();
 	}
 
 	setTimeout(splashScreen, 5100);
 });
 
 app.on("window-all-closed", () => {
+	exec("Stop-Process -Name powershell.exe -Force");
 	if (process.platform !== "darwin") app.quit();
+	app.quit();
 });
