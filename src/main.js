@@ -18,7 +18,7 @@ app.on("ready", () => {
 		y: 0,
 		alwaysOnTop: true,
 		autoHideMenuBar: true,
-		icon: __dirname + "/src/assets/Icon.png",
+		icon: "assets/Icon.png",
 		webPreferences: {
 			nodeIntegration: true,
 			contextIsolation: false,
