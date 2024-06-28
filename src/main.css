@@ -28,11 +28,16 @@ body {
 	justify-content: center;
 }
 
+.contentHeadline {
+	text-align: center;
+	font-weight: 900;
+}
+
 .startButton {
 	padding: 16px 64px;
 	border: none;
 	border-radius: 8px;
-	background-color: rgb(43, 177, 43);
+	background-color: #49ff49;
 	font-size: 1.2rem;
 	color: white;
 	font-weight: 600;
@@ -41,14 +46,14 @@ body {
 .startButton:hover {
 	cursor: pointer;
 	transition: 0.4s;
-	background-color: rgb(37, 158, 37);
+	background-color: #35b435;
 }
 
 .stopButton {
 	padding: 16px 64px;
 	border: none;
 	border-radius: 8px;
-	background-color: rgb(177, 43, 43);
+	background-color: #ff4949;
 	font-size: 1.2rem;
 	color: white;
 	font-weight: 600;
@@ -57,5 +62,5 @@ body {
 .stopButton:hover {
 	cursor: pointer;
 	transition: 0.4s;
-	background-color: rgb(158, 37, 37);
+	background-color: #cb2c2c;
 }
