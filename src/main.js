@@ -1,32 +1,33 @@
 "use strict";
 
-const { app, BrowserWindow } = require("electron");
+const { app, BrowserWindow, screen } = require("electron");
 const path = require("node:path");
 const { exec } = require("child_process");
 
 let splash;
 
 app.on("ready", () => {
-	// const { width, height } =
-	// 	require("electron").screen.getPrimaryDisplay().workAreaSize;
+	const primaryDisplay = screen.getPrimaryDisplay();
+    const { width, height } = primaryDisplay.workAreaSize;
+
+    // Berechnen Sie die Position des Fensters
+    const x = width - 400;
+    const y = height - 650;
 
 	const mainWindow = new BrowserWindow({
-		// width: width / 2,
-		// height: height,
 		width: 400,
-		height: 650,
-		show: false,
-		// x: width / 2,
-		x: 0,
-		y: 0,
-		alwaysOnTop: true,
-		autoHideMenuBar: true,
-		icon: "assets/Icon.png",
-		webPreferences: {
-			nodeIntegration: true,
-			contextIsolation: false,
-			preload: path.join(__dirname, "preload.js"),
-		},
+        height: 650,
+        show: false,
+        x: x,
+        y: y,
+        alwaysOnTop: true,
+        autoHideMenuBar: true,
+        icon: path.join(__dirname, 'assets/Icon.png'),
+        webPreferences: {
+            nodeIntegration: true,
+            contextIsolation: false,
+            preload: path.join(__dirname, 'preload.js'),
+        },
 	});
 	const splash = new BrowserWindow({
 		width: 810,

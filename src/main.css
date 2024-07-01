@@ -31,13 +31,15 @@ body {
 .contentHeadline {
 	text-align: center;
 	font-weight: 900;
+	color: var(--primary);
 }
 
 .startButton {
-	padding: 16px 64px;
+	width: 13rem;
+	padding: 12px 64px;
 	border: none;
 	border-radius: 8px;
-	background-color: #49ff49;
+	background-color: #76ff76;
 	font-size: 1.2rem;
 	color: white;
 	font-weight: 600;
@@ -50,7 +52,8 @@ body {
 }
 
 .stopButton {
-	padding: 16px 64px;
+	width: 13rem;
+	padding: 12px 64px;
 	border: none;
 	border-radius: 8px;
 	background-color: #ff4949;
