@@ -4,12 +4,29 @@
 	"description": "Your buddy for homeoffice",
 	"main": "src/main.js",
 	"scripts": {
-		"start": "electron ."
+		"start": "electron .",
+		"pack": "electron-builder --dir",
+    	"dist": "electron-builder"
+	},
+	"build": {
+		"appId": "com.yourapp.id",
+		"win": {
+			"icon": "src/assets/Icon.png",
+			"target": [
+				{
+					"target": "portable",
+						"arch": [
+							"x64"
+						]
+				}
+			]
+		}
 	},
 	"author": "Colin Grahm",
 	"license": "MIT",
 	"devDependencies": {
-		"electron": "^28.0.0"
+		"electron": "^28.0.0",
+		"electron-builder": "^24.13.3"
 	},
 	"dependencies": {
 		"child_process": "^1.0.2",
