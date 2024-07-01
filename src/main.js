@@ -7,14 +7,17 @@ const { exec } = require("child_process");
 let splash;
 
 app.on("ready", () => {
-	const { width, height } =
-		require("electron").screen.getPrimaryDisplay().workAreaSize;
+	// const { width, height } =
+	// 	require("electron").screen.getPrimaryDisplay().workAreaSize;
 
 	const mainWindow = new BrowserWindow({
-		width: width / 2,
-		height: height,
+		// width: width / 2,
+		// height: height,
+		width: 400,
+		height: 650,
 		show: false,
-		x: width / 2,
+		// x: width / 2,
+		x: 0,
 		y: 0,
 		alwaysOnTop: true,
 		autoHideMenuBar: true,
