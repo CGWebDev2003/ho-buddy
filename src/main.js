@@ -32,6 +32,7 @@ app.on("ready", () => {
 	const splash = new BrowserWindow({
 		width: 810,
 		height: 610,
+		icon: path.join(__dirname, 'assets/Icon.png'),
 		frame: false,
 		transparent: true,
 		alwaysOnTop: true,

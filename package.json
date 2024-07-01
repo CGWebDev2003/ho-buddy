@@ -11,7 +11,7 @@
 	"build": {
 		"appId": "com.yourapp.id",
 		"win": {
-			"icon": "src/assets/Icon.png",
+			"icon": "src/assets/icon.ico",
 			"target": [
 				{
 					"target": "portable",
